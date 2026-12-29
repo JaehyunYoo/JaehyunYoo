@@ -1,0 +1,87 @@
+[
+  {
+    "enabled": true,
+    "icon": "📱",
+    "name": "Taplogue",
+    "url": "",
+    "private": true,
+    "description": "Scenario-driven mobile app QA for real devices & simulators — macOS Desktop App + MCP Server with Screen Maps, $0 Model-Free Replay, AI self-healing, and Maestro YAML export.",
+    "tags": [
+      { "label": "TypeScript", "color": "3178C6", "logo": "typescript" },
+      { "label": "Tauri", "color": "24C8DB", "logo": "tauri" },
+      { "label": "MCP", "color": "10B981" }
+    ]
+  },
+  {
+    "enabled": true,
+    "icon": "📑",
+    "name": "Galpi",
+    "url": "https://github.com/JaehyunYoo/galpi",
+    "private": false,
+    "description": "Personal macOS notes app summoned from the notch or a global hotkey — Markdown editing, audio recording, ChatGPT/Claude AI meeting minutes, and custom themes.",
+    "tags": [
+      { "label": "Swift", "color": "F05138", "logo": "swift" },
+      { "label": "macOS", "color": "0F172A", "logo": "apple" }
+    ]
+  },
+  {
+    "enabled": true,
+    "icon": "📊",
+    "name": "Poby Charts",
+    "url": "https://github.com/JaehyunYoo/poby-chart",
+    "private": false,
+    "description": "16 interactive inline chart types (KPIs, funnels, cohort heatmaps, activity rings, Gantt timelines, sortable tables) rendered natively inside Paseo chat replies.",
+    "tags": [
+      { "label": "TypeScript", "color": "3178C6", "logo": "typescript" },
+      { "label": "Paseo Plugin", "color": "10B981" }
+    ]
+  },
+  {
+    "enabled": true,
+    "icon": "🪟",
+    "name": "Poby Split Session",
+    "url": "https://github.com/JaehyunYoo/poby-split-session",
+    "private": false,
+    "description": "Open any live Paseo agent session inside a right or bottom split pane with Full, Simple, and Watch composer modes — zero context switching.",
+    "tags": [
+      { "label": "TypeScript", "color": "3178C6", "logo": "typescript" },
+      { "label": "Paseo Plugin", "color": "10B981" }
+    ]
+  },
+  {
+    "enabled": true,
+    "icon": "🖍️",
+    "name": "Poby Highlighter",
+    "url": "https://github.com/JaehyunYoo/poby-highlights",
+    "private": false,
+    "description": "Select, color-code, annotate, search, and quote key sentences directly inside AI agent chats — keep insights organized per session or globally.",
+    "tags": [
+      { "label": "TypeScript", "color": "3178C6", "logo": "typescript" },
+      { "label": "Paseo Plugin", "color": "10B981" }
+    ]
+  },
+  {
+    "enabled": true,
+    "icon": "📅",
+    "name": "Poby Calendar",
+    "url": "https://github.com/JaehyunYoo/poby-calendar",
+    "private": false,
+    "description": "Live sidebar next-event status, quick meeting join popover, agenda views, and pre-event reminders synced with macOS EventKit & iCal feeds.",
+    "tags": [
+      { "label": "TypeScript", "color": "3178C6", "logo": "typescript" },
+      { "label": "Paseo Plugin", "color": "10B981" }
+    ]
+  },
+  {
+    "enabled": false,
+    "icon": "🌉",
+    "name": "Figma Keybridge",
+    "url": "https://github.com/JaehyunYoo/figma-keybridge",
+    "private": false,
+    "description": "Translation & localization key bridge plugin connecting Figma design canvases directly with product engineering workflows.",
+    "tags": [
+      { "label": "Figma", "color": "F24E1E", "logo": "figma" },
+      { "label": "Design Tooling", "color": "6366F1" }
+    ]
+  }
+]

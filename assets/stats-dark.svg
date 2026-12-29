@@ -1,0 +1,69 @@
+<svg width="495" height="195" viewBox="0 0 495 195" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Poby GitHub Overview">
+  <style>
+    .title { font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #34D399; letter-spacing: -0.2px; }
+    .sub { font: 500 11px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8B949E; }
+    .label { font: 500 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .value { font: 700 12.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #E6EDF3; }
+    .row { opacity: 0; animation: fadeIn 0.45s ease forwards; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <defs>
+    <clipPath id="card-clip-stats-dark">
+      <rect x="0.5" y="0.5" width="494" height="194" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip-stats-dark)">
+    <rect x="0" y="0" width="495" height="195" fill="#0D1117"/>
+    <rect x="0" y="0" width="495" height="3.5" fill="#10B981"/>
+  </g>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="10" fill="none" stroke="#21262D"/>
+  <text x="24" y="34" class="title">GitHub Overview</text>
+  <text x="471" y="34" text-anchor="end" class="sub">@JaehyunYoo · 2026-12-29</text>
+  <line x1="24" y1="45" x2="471" y2="45" stroke="#21262D" stroke-width="1"/>
+  
+    <g transform="translate(24, 66)">
+      <g class="row" style="animation-delay: 0.08s">
+        <svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+        </svg>
+        <text x="24" y="0" class="label">Total Contributions</text>
+        <text x="447" y="0" text-anchor="end" class="value">4,618</text>
+      </g>
+    </g>
+    <g transform="translate(24, 90)">
+      <g class="row" style="animation-delay: 0.16s">
+        <svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 17l6-6 4 4 8-8M17 7h4v4"/>
+        </svg>
+        <text x="24" y="0" class="label">Years on GitHub</text>
+        <text x="447" y="0" text-anchor="end" class="value">8+ yrs (since 2018)</text>
+      </g>
+    </g>
+    <g transform="translate(24, 114)">
+      <g class="row" style="animation-delay: 0.24s">
+        <svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2V7z"/>
+        </svg>
+        <text x="24" y="0" class="label">Original Repositories</text>
+        <text x="447" y="0" text-anchor="end" class="value">31</text>
+      </g>
+    </g>
+    <g transform="translate(24, 138)">
+      <g class="row" style="animation-delay: 0.32s">
+        <svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 7a4 4 0 100-8 4 4 0 000 8z"/>
+        </svg>
+        <text x="24" y="0" class="label">Followers</text>
+        <text x="447" y="0" text-anchor="end" class="value">26</text>
+      </g>
+    </g>
+    <g transform="translate(24, 162)">
+      <g class="row" style="animation-delay: 0.40s">
+        <svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+        </svg>
+        <text x="24" y="0" class="label">Active Focus</text>
+        <text x="447" y="0" text-anchor="end" class="value">TypeScript · Swift · Flutter</text>
+      </g>
+    </g>
+</svg>

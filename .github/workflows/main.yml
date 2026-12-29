@@ -1,29 +1,66 @@
-name: GitHub-Profile-3D-Contrib
+name: Update Profile Dashboard & 3D Contrib
 
 on:
   schedule: # 03:00 JST == 18:00 UTC
     - cron: "0 18 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "projects.json"
+      - ".github/scripts/render_projects.py"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 concurrency:
   group: profile-3d-contrib
   cancel-in-progress: false
 
 jobs:
-  build:
+  sync-projects:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
+    name: sync-featured-projects
+    if: github.event_name == 'push'
     steps:
       - uses: actions/checkout@v4
+      - name: Render Featured Projects from projects.json
+        run: python3 .github/scripts/render_projects.py
+      - name: Commit & Push
+        run: |
+          git config user.name JaehyunYoo
+          git config user.email nike361@naver.com
+          git add README.md
+          git commit -m "chore: sync featured projects from projects.json" || exit 0
+          git pull --rebase origin main
+          git push
+
+  build:
+    runs-on: ubuntu-latest
+    name: generate-profile-dashboard
+    if: github.event_name != 'push'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Render Featured Projects from projects.json
+        run: python3 .github/scripts/render_projects.py
+
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+
+      - name: Generate GitHub Overview & Languages SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/generate_stats.py
+
       - name: Commit & Push
         run: |
           git config user.name JaehyunYoo
           git config user.email nike361@naver.com
           git add -A .
-          git commit -m "generated" || exit 0
+          git commit -m "chore: update profile dashboard & 3d contrib" || exit 0
           git pull --rebase origin main
           git push
