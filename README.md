@@ -28,7 +28,6 @@
   <a href="mailto:wlskrknike@gmail.com">
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=JaehyunYoo&style=for-the-badge&color=10B981&label=VIEWS" alt="Profile Views" />
 </p>
 
 </div>
